@@ -1,0 +1,27 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+  margin: 0;
+  background-color: #0B2434;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+div#root{
+  height: 100%;
+  width: 100%;
+  max-width: 400px;
+  max-height: 400px;
+}
+
+main{
+  background-color: white;
+  border-radius: 5px;
+  height: 100%;
+}
